@@ -1,0 +1,90 @@
+QMainWindow {
+    background-color: #F5F5F7;
+}
+
+#scrollArea, #container {
+    max-width: 480px;
+    background-color: transparent;
+}
+
+#container {
+    background-color: transparent;
+}
+
+
+#RadioCard {
+    min-width: 400px;
+    max-width: 450px;
+}
+
+#RadioCard:hover {
+    background-color: #f0f0f0;
+}
+
+#StationName {
+    color: #212121;
+    font-size: 15px;
+    font-weight: bold;
+    background-color: transparent;
+}
+
+#StationTags {
+    color: #757575;
+    font-size: 12px;
+}
+
+QLineEdit {
+    background-color: white;
+    border: 1px solid #E0E0E0;
+    border-radius: 20px;
+    padding: 10px 20px;
+    font-size: 14px;
+    color: #333;
+}
+
+QLineEdit:focus {
+    border: 2px solid #6200EE;
+}
+
+QPushButton#SearchBtn {
+    background-color: #6200EE;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 13px;
+    padding: 0px 25px;
+    min-height: 40px;
+}
+
+QPushButton#SearchBtn:hover {
+    background-color: #3700B3;
+}
+
+QPushButton#SearchBtn:pressed {
+    background-color: #03DAC6;
+}
+
+QPushButton#StopBtn {
+    background-color: #FF5252;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    min-height: 35px;
+    padding: 0px 15px;
+}
+
+QSlider::groove:horizontal {
+    height: 4px;
+    background: #E0E0E0;
+    border-radius: 2px;
+}
+
+QSlider::handle:horizontal {
+    background: #6200EE;
+    width: 16px;
+    height: 16px;
+    margin: -6px 0;
+    border-radius: 8px;
+}
